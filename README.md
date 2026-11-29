@@ -1,4 +1,5 @@
-# [Project Title]
+# Applying Linear Regression and Multiple Linear
+Regression Algorithm in Real-World Data
 
 > **Academic learning activity — not a full research study.** The professor provided the [dataset / data workbook] and [starter code / notebook] for this assignment. The goal was to learn [topic / concepts] by following the supplied workflow. The supplied code is not presented as independently authored.
 
